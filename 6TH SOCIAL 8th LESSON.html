@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ప్రభుత్వం - పూర్తి సమాచారం</title>
+    <link href="https://fonts.googleapis.com/css2?family=Mandali&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0277bd;
+            --secondary: #01579b;
+            --accent: #ff8f00;
+            --bg-color: #e1f5fe;
+            --text-color: #212121;
+            --card-bg: #ffffff;
+            --placeholder-bg: #e1f5fe;
+            --placeholder-border: #81d4fa;
+            --placeholder-text: #01579b;
+            --table-even: #f0f8ff;
+            --highlight-bg: #fff8e1;
+            --border-color: #b3e5fc;
+        }
+
+        [data-theme="dark"] {
+            --primary: #4fc3f7;
+            --secondary: #81d4fa;
+            --accent: #ffb300;
+            --bg-color: #121212;
+            --text-color: #e0e0e0;
+            --card-bg: #1e1e1e;
+            --placeholder-bg: #2c2c2c;
+            --placeholder-border: #424242;
+            --placeholder-text: #4fc3f7;
+            --table-even: #2a2a2a;
+            --highlight-bg: #332712;
+            --border-color: #444444;
+        }
+
+        body {
+            font-family: 'Mandali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            margin: 0;
+            padding: 20px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: background-color 0.3s ease;
+            position: relative;
+        }
+
+        .theme-toggle {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            background: var(--secondary);
+            color: #ffffff;
+            border: none;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: background 0.2s;
+        }
+
+        .theme-toggle:hover {
+            opacity: 0.9;
+        }
+
+        h1, h2, h3 {
+            color: var(--primary);
+        }
+
+        h1 {
+            text-align: center;
+            border-bottom: 3px solid var(--accent);
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            padding-right: 90px;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 8px;
+            margin-top: 40px;
+        }
+
+        p, li {
+            font-size: 1.15rem;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 25px 0;
+            background: var(--placeholder-bg);
+            padding: 15px;
+            border-radius: 8px;
+            border: 2px dashed var(--placeholder-border);
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            max-height: 350px;
+            border-radius: 6px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+
+        .image-caption {
+            font-size: 0.95rem;
+            color: var(--placeholder-text);
+            margin-top: 8px;
+            font-style: italic;
+        }
+
+        .highlight-box {
+            background-color: var(--highlight-bg);
+            border-left: 5px solid var(--accent);
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container" id="mainContainer">
+    <button class="theme-toggle" id="themeToggleBtn" onclick="toggleTheme()">☾</button>
+
+    <h1>ప్రభుత్వం</h1>
+
+    <div class="image-container">
+        <img src="https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800" alt="ప్రభుత్వ వ్యవస్థ మరియు పార్లమెంట్">
+        <div class="image-caption">ప్రభుత్వ విభాగాలు మరియు పాలనా వ్యవస్థ</div>
+    </div>
+
+    <p>ప్రజల ఆహార, గృహ సౌకర్యాల కల్పనకు, ప్రకృతి విపత్తుల సమయంలో ప్రజలకు సహాయం చేయుటకు, తీవ్రవాదం నుండి దేశ సరిహద్దులను కాపాడుటకు ఏర్పాటు చేయబడిన ఒక వ్యవస్థ <strong>ప్రభుత్వం</strong>. ఒక దేశాన్ని లేదా ఒక రాష్ట్రాన్ని నియంత్రిస్తూ వాటి కొరకు నిర్ణయాలు తీసుకునే ప్రజల సమూహాన్ని ప్రభుత్వం అంటారు.</p>
+
+    <p>సాధారణంగా ప్రభుత్వం మూడు విభాగాలను కలిగి ఉంటుంది:</p>
+    <ul>
+        <li>1. <strong>శాసన నిర్మాణ శాఖ</strong> - నిర్ణయాలను లేదా చట్టాలను చేసే విభాగం (ఉదాహరణ: భారత పార్లమెంట్‌)</li>
+        <li>2. <strong>కార్యనిర్వాహక శాఖ</strong> - నిర్ణయాలను లేదా చట్టాలను అమలుపరిచే విభాగం (ఉదాహరణ: రాష్ట్రపతి భవన్‌)</li>
+        <li>3. <strong>న్యాయశాఖ</strong> - చట్టాలను వ్యాఖ్యానించే న్యాయస్థానాలతో కూడిన వ్యవస్థ (ఉదాహరణ: సుప్రీం కోర్ట్‌)</li>
+    </ul>
+
+    <p>నిర్ణయాలు తీసుకోవడంతో పాటు పాఠశాలలు, ఆసుపత్రులు, రోడ్లు నిర్మించడం వంటి అనేక కార్యకలాపాలను ప్రభుత్వం నిర్వహిస్తుంది. ప్రజల సంక్షేమం కోసం ప్రభుత్వం వివిధ పథకాలను కూడా అమలు చేస్తుంది. రాచరికం మరియు ప్రజాస్వామ్యం వంటి అనేక రకాల ప్రభుత్వాలు ప్రాచీన కాలం నుండి నేటి వరకు పనిచేస్తున్నాయి.</p>
+
+    <h2>రాచరికం</h2>
+    <p>ఒక రాజు లేదా రాణి చేసే పాలనను <strong>రాచరికం</strong> అంటారు. రాజు లేదా రాణి వారసత్వంగా అధికారంలోకి వస్తారు. ఉదాహరణకు అశోకుడు తన తండ్రి బిందుసారుడి తర్వాత అధికారంలోకి వచ్చాడు. కొంతమంది చక్రవర్తులు అన్ని అధికారాలను తానే కలిగి ఉంటారు, మరికొందరు ప్రభుత్వంలోని ఇతర శాఖల అధికారులతో పంచుకుంటారు. కాబట్టి పౌరులకు రాజును బట్టి హక్కులు మరియు సౌకర్యాలు ఉండవచ్చు. ఉదాహరణకు ప్రజలు ఇతర రాజుల పాలన కంటే అశోకుని పాలనలో ఎక్కువ స్వేచ్ఛ మరియు సౌకర్యం పొందారు.</p>
+
+    <h2>ప్రజాస్వామ్యం</h2>
+    <p>ప్రజలు నడుపుతున్న ప్రభుత్వ రూపమే ప్రజాస్వామ్యం. ప్రజాస్వామ్యానికి జన్మస్థలం - <strong>గ్రీసు</strong>. ప్రజల యొక్క, ప్రజల కోసం పనిచేసే ప్రభుత్వమే ప్రజాస్వామ్యం అన్నది - <strong>అబ్రహం లింకన్‌</strong> (అబ్రహం లింకన్‌ అమెరికా దేశానికి చెందిన మాజీ అధ్యక్షుడు).</p>
+    <p>ప్రజాస్వామ్యంలో ప్రతి పౌరుడికి ఓటు వేయడానికి అనుమతి ఉంది. ప్రతి పౌరుడు వారి ప్రతినిధుల ద్వారా నిర్ణయాలు తీసుకోవడంలో లేదా చట్టాలు చేయడంలో పాల్గొంటారు. ప్రజాస్వామ్యంలో అధికారం వారసత్వంగా పొందలేము.</p>
+
+    <h2>ప్రజాస్వామ్య ప్రభుత్వాలు</h2>
+    <p>ప్రజాస్వామ్యంలో రెండు రకాల ప్రజాస్వామ్యాలు కలవు:</p>
+    <ul>
+        <li>1. ప్రత్యక్ష ప్రజాస్వామ్యం</li>
+        <li>2. పరోక్ష ప్రజాస్వామ్యం</li>
+    </ul>
+
+    <div class="highlight-box">
+        <p><strong>ప్రత్యక్ష ప్రజాస్వామ్యం:</strong> ప్రజలు నేరుగా నిర్ణయం తీసుకోవడంలో పాల్గొంటారు. ప్రత్యక్ష ప్రజాస్వామ్యానికి ఉదాహరణ - <strong>స్విట్జర్లాండ్‌</strong>. ఈ దేశంలో ప్రజలు ఒక ప్రదేశంలో సమావేశమై నిర్ణయాలు తీసుకుంటారు లేదా చట్టాలు చేస్తారు. స్విట్జర్లాండ్‌లో తక్కువ జనాభా ఉన్నందున ప్రత్యక్ష ప్రజాస్వామ్యం సాధ్యమైంది. ప్రత్యక్ష ప్రజాస్వామ్యంలో పౌరులు మాత్రమే చట్టాలు చేయగలరు, ఇందులో అన్ని మార్పులను పౌరులు ఆమోదించాలి. స్విట్జర్లాండ్‌కు విజయవంతమైన ప్రత్యక్ష ప్రజాస్వామ్యానికి సుదీర్ఘ చరిత్ర ఉంది.</p>
+    </div>
+
+    <p><strong>పరోక్ష ప్రజాస్వామ్యం:</strong> దీనిని ప్రాతినిధ్య ప్రజాస్వామ్యం అంటారు. ప్రజాస్వామ్యం యొక్క ఈ రూపంలో ప్రజలు తమ ప్రతినిధుల ద్వారా పరోక్షంగా నిర్ణయం తీసుకోవడంలో పాల్గొంటారు. అధికంగా జనాభా ఉండడం వల్ల భారతదేశం సహా చాలా దేశాలు పరోక్ష ప్రజాస్వామ్యాన్ని అనుసరిస్తున్నాయి. రాజకీయ నాయకులు పార్లమెంటరీ విధానం ప్రకారం మాత్రమే పాలన చేస్తారు.</p>
+
+    <h2>ఎన్నికలు</h2>
+    <p>ప్రతినిధిని ఎన్నుకునే విధానాన్ని <strong>ఎన్నికలు</strong> అంటారు. పరోక్ష ప్రజాస్వామ్య విజయం ఎన్నికలపై ఆధారపడి ఉంటుంది. ఎన్నికలు ఇక్కడ కీలక పాత్ర పోషిస్తాయి కాబట్టి పరోక్ష ప్రజాస్వామ్యంలో ఎన్నికలు స్వేచ్ఛగా మరియు నిష్పక్షపాతంగా జరగాలి. ప్రాతినిధ్య సూత్రంతో పాటు ప్రజాస్వామ్యంలోని ప్రధాన సూత్రాలలో మెజారిటీ పాలన ఒకటి. ప్రాతినిధ్య ప్రజాస్వామ్యంలో సాధారణ మెజారిటీ ద్వారా ప్రతినిధులు ఎన్నికవుతారు. ఈ విధంగా ఎన్నికైన ప్రజాప్రతినిధులు కూడా నిర్ణయాలు తీసుకునేటప్పుడు మెజారిటీ విధానాన్ని అమలుపరుస్తారు.</p>
+
+    <p>శాసన నిర్మాణ శాఖ మరియు కార్యనిర్వాహక శాఖల మధ్య సంబంధం ఆధారంగా పరోక్ష ప్రజాస్వామ్యం రెండు రకాలు:</p>
+    <ul>
+        <li>1. <strong>పార్లమెంటరీ వ్యవస్థ</strong> - ఈ వ్యవస్థలో శాసన నిర్మాణ శాఖ నుండి కార్యనిర్వాహక శాఖ ఏర్పడుతుంది. కార్యనిర్వాహక శాఖ శాసన నిర్మాణ శాఖకు బాధ్యత వహిస్తుంది. (ఉదాహరణ: భారత్‌, బ్రిటన్‌)</li>
+        <li>2. <strong>అధ్యక్ష తరహా వ్యవస్థ</strong> - ఈ వ్యవస్థలో శాసన నిర్మాణ శాఖ నుండి కార్యనిర్వాహక శాఖ ఏర్పడదు. కార్యనిర్వాహక శాఖ శాసన నిర్మాణ శాఖకు బాధ్యత వహించదు. (ఉదాహరణ: అమెరికా, బ్రెజిల్‌)</li>
+    </ul>
+
+    <p>భారతదేశం అత్యధిక జనాభా గల విశాలమైన దేశం. భారతదేశంలో వివిధ స్థాయిలో వివిధ రకాల ప్రభుత్వాలు పని చేస్తాయి:</p>
+    <ul>
+        <li>1. జాతీయ స్థాయిలో - <strong>కేంద్ర ప్రభుత్వం</strong></li>
+        <li>2. రాష్ట్ర స్థాయిలో - <strong>రాష్ట్ర ప్రభుత్వం</strong></li>
+        <li>3. స్థానిక స్థాయిలో - <strong>స్థానిక ప్రభుత్వం</strong></li>
+    </ul>
+
+    <p>ఒక దేశం యొక్క చట్టాలు మరియు మౌలిక సూత్రాలను కలిగి ఉన్న పత్రాన్ని <strong>రాజ్యాంగం</strong> అంటారు. పనిచేయడానికి లేదా మాట్లాడడానికి ఎన్నుకోబడిన లేదా నియమించబడిన వ్యక్తులను <strong>ప్రతినిధులు</strong> అంటారు.</p>
+
+</div>
+
+<script>
+    function toggleTheme() {
+        const html = document.documentElement;
+        const btn = document.getElementById('themeToggleBtn');
+        
+        if (html.getAttribute('data-theme') === 'dark') {
+            html.removeAttribute('data-theme');
+            btn.textContent = '☾';
+        } else {
+            html.setAttribute('data-theme', 'dark');
+            btn.textContent = '☼';
+        }
+    }
+</script>
+
+</body>
+</html>

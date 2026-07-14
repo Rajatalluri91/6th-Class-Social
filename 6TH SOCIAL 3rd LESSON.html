@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>పటములు - రకాలు మరియు ఉపయోగాలు</title>
+    <link href="https://fonts.googleapis.com/css2?family=Mandali&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a237e;
+            --secondary: #0d47a1;
+            --accent: #ff6f00;
+            --bg-color: #f4f6f9;
+            --text-color: #333333;
+            --card-bg: #ffffff;
+            --placeholder-bg: #eef2f7;
+            --placeholder-border: #90caf9;
+            --placeholder-text: #1565c0;
+            --table-even: #f9fafb;
+            --highlight-bg: #fff8e1;
+            --border-color: #d1d5db;
+        }
+
+        [data-theme="dark"] {
+            --primary: #9fa8da;
+            --secondary: #64b5f6;
+            --accent: #ffb74d;
+            --bg-color: #121212;
+            --text-color: #e0e0e0;
+            --card-bg: #1e1e1e;
+            --placeholder-bg: #2c2c2c;
+            --placeholder-border: #424242;
+            --placeholder-text: #90caf9;
+            --table-even: #2a2a2a;
+            --highlight-bg: #332712;
+            --border-color: #444444;
+        }
+
+        body {
+            font-family: 'Mandali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            margin: 0;
+            padding: 20px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: background-color 0.3s ease;
+            position: relative;
+        }
+
+        .theme-toggle {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            background: var(--secondary);
+            color: #ffffff;
+            border: none;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: background 0.2s;
+        }
+
+        .theme-toggle:hover {
+            opacity: 0.9;
+        }
+
+        h1, h2, h3 {
+            color: var(--primary);
+        }
+
+        h1 {
+            text-align: center;
+            border-bottom: 3px solid var(--accent);
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            padding-right: 90px;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 8px;
+            margin-top: 40px;
+        }
+
+        p, li {
+            font-size: 1.2rem;
+        }
+
+        ul, ol {
+            padding-left: 25px;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 25px 0;
+            background: var(--placeholder-bg);
+            padding: 15px;
+            border-radius: 8px;
+            border: 2px dashed var(--placeholder-border);
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            max-height: 350px;
+            border-radius: 6px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+
+        .image-caption {
+            font-size: 0.95rem;
+            color: var(--placeholder-text);
+            margin-top: 8px;
+            font-style: italic;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background: var(--card-bg);
+        }
+
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--secondary);
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: var(--table-even);
+        }
+
+        .highlight-box {
+            background-color: var(--highlight-bg);
+            border-left: 5px solid var(--accent);
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        a {
+            color: var(--secondary);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container" id="mainContainer">
+    <button class="theme-toggle" id="themeToggleBtn" onclick="toggleTheme()">☾</button>
+
+    <h1>పటములు (Maps)</h1>
+
+    <div class="image-container">
+        <img src="https://i.ibb.co/HnDwn0K/3.jpg" alt="ప్రపంచ పటం">
+        <div class="image-caption">
+
+
+ భూమి లేదా దాని భాగాల ప్రామాణిక కొలతల పటం</div>
+    </div>
+
+    <p>భూమి యొక్క ఆకృతిని ఒకే మొత్తంగా అధ్యయనం చేయాలనుకున్నప్పుడు మనకు గ్లోబ్ ఉపయోగపడుతుంది. కానీ దేశం, రాష్ట్రం, జిల్లా, నగరం ఇలా ఒక్కొక్క భాగాన్ని గురించి వివరంగా తెలుసుకోవాలనుకున్నప్పుడు మనం అధికంగా పటాలను ఉపయోగిస్తాము. ప్రామాణిక కొలతలతో గీసిన పటాన్ని పటం లేదా మానచిత్రం అంటారు. పటాలను తయారు చేసే వారిని <strong>కార్టోగ్రాఫర్లు (Cartographers)</strong> అంటారు. పటాల సంకలనాన్ని <strong>అట్లాస్ (Atlas)</strong> అంటారు.</p>
+
+    <p>చిత్తు చిత్రం అనేది ముఖ్యంగా స్కేలు ఉపయోగించకుండా గుర్తు ఉన్నదానిని బట్టి అప్పటికప్పుడు పరిశీలించి గీసేది. దీనిని స్కేలు, దిక్కులు చూపకుండానే గీయవచ్చు. అయితే పటం అనగా మొత్తం భూమిని గాని లేదా అందులోని ఒక భాగం గురించి గాని ఒక సమ ఉపరితలంపై స్కేలుకి అనుగుణంగా చూపడానికి ఉపయోగించేది. <strong>దిక్కులు, స్కేలు, చిహ్నాలు</strong> మొదలైనవి పటంలోని ముఖ్యమైన అంశాలు.</p>
+
+    <h2>పటంలోని ముఖ్యమైన అంశాలు</h2>
+    
+    <h3>1. దిక్కులు (Directions)</h3>
+    <p>ఉదయిస్తున్న సూర్యుడికి ఎదురుగా నిలబడితే మన ఎదురుగా ఉన్న దిక్కు తూర్పు, వెనక వైపున ఉన్న దిక్కు పడమర, ఎడమ చేతి వైపు ఉన్న దిక్కు ఉత్తరం, కుడి చేతి వైపు ఉన్న దిక్కు దక్షిణం. ఈ నాలుగు దిక్కులను ప్రధాన దిక్కులు అంటారు. వీటిలో ఉత్తర దిక్కును ప్రధాన దిక్కుగా భావిస్తారు కాబట్టి అన్ని పటాలలోనూ కుడి చేతి వైపు పైన <strong>N</strong> అనే అక్షరము బాణం గుర్తు ఉంటుంది. ఈ నాలుగు దిక్కులకు మధ్యస్థంగా ఉండే మిగిలిన నాలుగు దిక్కులు - <strong>ఈశాన్యం, ఆగ్నేయం, నైరుతి, వాయువ్యం</strong> (వీటిని మూలలు అంటారు).</p>
+
+    <h3>2. స్కేలు (Scale)</h3>
+    <p>భూమిపై గల వాస్తవ దూరానికి, పటంలో చూపబడిన దూరానికి మధ్య గల నిష్పత్తిని స్కేలు అంటారు. పటంలో రెండు ప్రాంతాల మధ్య గల వాస్తవ దూరాన్ని లెక్కించడానికి ఇది ఉపయోగపడుతుంది.</p>
+
+    <h3>3. చిహ్నాలు (Symbols)</h3>
+    <p>పటంలో భవనాలు, రహదారులు, వంతెనలు వంటి వాటిని వాస్తవ పరిమాణం మరియు ఆకారంలో చూపలేము కాబట్టి వాటిని కొన్ని అక్షరాలు, రంగులు, చిత్రాలు, గీతలతో సూచిస్తారు. వీటిని చిహ్నాలు అంటారు. ఇవి తక్కువ స్థలంలో ఎంతో ఎక్కువ సమాచారాన్ని ఇస్తాయి మరియు భాష తెలియకపోయినా పటాన్ని సులభంగా అర్థం చేసుకోవడానికి సహాయపడతాయి.</p>
+
+    <div class="highlight-box">
+        <p><strong>భౌతిక పటాలలో రంగుల వాడకం (ఎత్తుపల్లాలు & జలభాగాలు):</strong></p>
+        <ul>
+            <li><strong>నీలం:</strong> జలభాగాలు సూచించడానికి</li>
+            <li><strong>ఆకుపచ్చ:</strong> మైదానాలు, పల్లపు భూములు చూపించడానికి</li>
+            <li><strong>పసుపు:</strong> పీఠభూములు సూచించడానికి</li>
+            <li><strong>గోధుమ:</strong> పర్వతాలు సూచించడానికి</li>
+        </ul>
+    </div>
+    <div class="image-container">
+        <img src="https://i.ibb.co/92ggd4g/4.jpg" alt="వివిధ రకాల పటాలు">
+        <div class="image-caption">పటాల నమూనా</div>
+    </div>
+    <h2>పటాల రకాలు</h2>
+    <div class="image-container">
+        <img src="https://i.ibb.co/3SR4Bwr/5.jpg" alt="వివిధ రకాల పటాలు">
+        <div class="image-caption"> రాజకీయ మరియు భౌతిక పటాల నమూనా</div>
+    </div>
+
+    <p>పటంలో చూపిన అంశం లేదా వాటి ఉపయోగాన్ని బట్టి పటాలను మూడు రకాలుగా వర్గీకరించవచ్చు:</p>
+    <ul>
+        <li><strong>రాజకీయ పటాలు:</strong> గ్రామాలు, నగరాలు, పట్టణాలు, జిల్లాలు, రాష్ట్రాలు, దేశాలు వాటి సరిహద్దులను చూపించే పటాలు. (ఉదా: ఆసియా ఖండంలోని భారతదేశ సరిహద్దు దేశాలైన పాకిస్తాన్, చైనా, నేపాల్ మొదలైనవి).</li>
+        <li><strong>భౌతిక పటాలు:</strong> పర్వతాలు, పీఠభూములు, మైదానాలు, సముద్రాలు, నదులు, ఎడారులు వంటి భౌగోళిక స్వరూపాల గురించి తెలియజేసేవి. (ఉదా: రాజస్థాన్ రాష్ట్రంలోని థార్ ఎడారి).</li>
+        <li><strong>విషయ నిర్దేశిత పటాలు:</strong> భూమి వినియోగం, ఉష్ణోగ్రత, వర్షపాతం, జనాభా, నేలలు, అడవులు, పంటలు, ఖనిజాలు, పరిశ్రమలు, రైలు మార్గాలు, రోడ్డు మార్గాల పంపిణీని తెలిపేవి.</li>
+    </ul>
+
+    <h2>స్కేలు ఆధారంగా పటాలు</h2>
+    <table>
+        <tr>
+            <th>పెద్ద తరహా పటాలు</th>
+            <th>చిన్న తరహా పటాలు</th>
+        </tr>
+        <tr>
+            <td>చిన్న ప్రాంతాలను గురించి తెలియజేస్తాయి (భూ సరిహద్దు పటాలు, భూ నైసర్గిక పటాలు). వ్యక్తిగత ఆస్తులు లేదా గ్రామీణ వివరాలు చూపుతాయి.</td>
+            <td>పెద్ద ప్రాంతాలను తెలుపుతాయి (ప్రపంచము, ఖండాలు లేదా దేశాలు). గోడ పటాలు మరియు అట్లాస్ దీనికి ఉదాహరణ.</td>
+        </tr>
+    </table>
+
+    <h2>పటాల వలన ఉపయోగాలు & ఆధునిక సాంకేతికత</h2>
+    <p>పటాలు ప్రదేశాలను గుర్తించడానికి, భూస్వరూపాలు చూడటానికి, రవాణా మార్గాలు తెలుసుకోవడానికి, యుద్ధ సమయంలో సైనికులకు మరియు పర్యాటకులకు మార్గదర్శకంగా ఉపయోగపడతాయి.</p>
+    <ul>
+        <li><strong>GPS (Global Positioning System):</strong> విశ్వంలో మనం ఉన్న స్థానాన్ని మరియు భూమ్మీద ఉండే వస్తువులను గుర్తించడానికి చాలా ముఖ్యమైన సాంకేతిక వ్యవస్థ.</li>
+        <li><strong>వెబ్ ఆధారిత పటాలు:</strong> ప్రపంచంలోని అన్ని భౌగోళిక ప్రాంతాల గురించి పూర్తి సమాచారాన్ని ఇస్తూ, అనేక ప్రదేశాలను ఉపగ్రహ విహంగ వీక్షణ (Satellite view) చేయడానికి ఉపయోగపడతాయి.</li>
+    </ul>
+
+</div>
+
+<script>
+    function toggleTheme() {
+        const html = document.documentElement;
+        const btn = document.getElementById('themeToggleBtn');
+        
+        if (html.getAttribute('data-theme') === 'dark') {
+            html.removeAttribute('data-theme');
+            btn.textContent = '☾';
+        } else {
+            html.setAttribute('data-theme', 'dark');
+            btn.textContent = '☼';
+        }
+    }
+</script>
+
+</body>
+</html>

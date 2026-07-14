@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>సౌర కుటుంబంలో మన భూమి</title>
+    <!-- Mandali Font from Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Mandali&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a237e;
+            --secondary: #0d47a1;
+            --accent: #ff6f00;
+            --bg-color: #f4f6f9;
+            --text-color: #333333;
+            --card-bg: #ffffff;
+            --placeholder-bg: #eef2f7;
+            --placeholder-border: #90caf9;
+            --placeholder-text: #1565c0;
+            --table-even: #f9fafb;
+            --highlight-bg: #fff8e1;
+            --border-color: #d1d5db;
+        }
+
+        [data-theme="dark"] {
+            --primary: #9fa8da;
+            --secondary: #64b5f6;
+            --accent: #ffb74d;
+            --bg-color: #121212;
+            --text-color: #e0e0e0;
+            --card-bg: #1e1e1e;
+            --placeholder-bg: #2c2c2c;
+            --placeholder-border: #424242;
+            --placeholder-text: #90caf9;
+            --table-even: #2a2a2a;
+            --highlight-bg: #332712;
+            --border-color: #444444;
+        }
+
+        body {
+            font-family: 'Mandali', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            margin: 0;
+            padding: 20px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: background-color 0.3s ease;
+            position: relative;
+        }
+
+        .theme-toggle {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            background: var(--secondary);
+            color: #ffffff;
+            border: none;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: background 0.2s;
+        }
+
+        .theme-toggle:hover {
+            opacity: 0.9;
+        }
+
+        h1, h2, h3 {
+            color: var(--primary);
+        }
+
+        h1 {
+            text-align: center;
+            border-bottom: 3px solid var(--accent);
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            padding-right: 90px;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 8px;
+            margin-top: 40px;
+        }
+
+        p, li {
+            font-size: 1.2rem;
+        }
+
+        ul, ol {
+            padding-left: 25px;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 25px 0;
+            background: var(--placeholder-bg);
+            padding: 15px;
+            border-radius: 8px;
+            border: 2px dashed var(--placeholder-border);
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            max-height: 350px;
+            border-radius: 6px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+
+        .image-caption {
+            font-size: 0.95rem;
+            color: var(--placeholder-text);
+            margin-top: 8px;
+            font-style: italic;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background: var(--card-bg);
+        }
+
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--secondary);
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: var(--table-even);
+        }
+
+        .highlight-box {
+            background-color: var(--highlight-bg);
+            border-left: 5px solid var(--accent);
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        a {
+            color: var(--secondary);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container" id="mainContainer">
+    <button class="theme-toggle" id="themeToggleBtn" onclick="toggleTheme()">☾</button>
+
+    <h1>సౌర కుటుంబంలో మన భూమి</h1>
+
+    <div class="image-container">
+        <!-- ఇక్కడ 'src' లో మీ చిత్రానికి సంబంధించిన డిఫాల్ట్ లేదా లోకల్ ఇమేజ్ పాత్ ఇచ్చుకోండి -->
+        <img src="https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?w=800" alt="రాత్రిపూట ఆకాశం">
+        <div class="image-caption">రాత్రిపూట ఆకాశంలో నక్షత్రాలు మరియు చంద్రుడు ఉన్న దృశ్యం</div>
+    </div>
+
+    <p>మనం రాత్రిపూట ఆకాశంలోకి చూసినప్పుడు ఆకాశంలో అనేక రకాల ప్రకాశవంతమైన వస్తువులను చూస్తూ ఉంటాము. ఆకాశంలో సూర్యుడు అనే ప్రకాశవంతమైన వస్తువు తన ప్రకాశం చేత మిగిలిన ప్రకాశవంతమైన వస్తువులన్నిటిని మనకు కనబడకుండా చేస్తుంది. సూర్యుడు, చంద్రుడు, రాత్రి ఆకాశంలో మెరుస్తున్న వస్తువులు, భూమి అన్నిటినీ కలిపి <strong>ఖగోళ వస్తువులు</strong> అంటారు.</p>
+
+    <h2>నక్షత్రాలు మరియు ఇతర ఖగోళ వస్తువులు</h2>
+    <p>కొన్ని ఖగోళ వస్తువులు చాలా పెద్దవిగా, వేడిగా ఉంటాయి. ఇవి వాయువులను కలిగి ఉండి, సొంతంగా వేడిని, కాంతిని కలిగి ఉండి వాటిని పెద్ద మొత్తంలో విడుదల చేస్తాయి. వీటిని <strong>నక్షత్రాలు</strong> అంటారు. సూర్యుడు ఒక నక్షత్రం. రాత్రిపూట ఆకాశంలో మనకు కనబడే లెక్కలేని నక్షత్రాలు కూడా సూర్యుడు లాంటివే.</p>
+    
+    <div class="image-container">
+        <img src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?w=800" alt="సూర్యుడు మరియు సౌర వ్యవస్థ">
+        <div class="image-caption">సూర్యుడు మరియు సౌర వ్యవస్థ నమూనా</div>
+    </div>
+
+    <p>కొన్ని ఖగోళ వస్తువులు సొంతంగా వేడిని, కాంతిని కలిగి ఉండవు. ఇవి నక్షత్రాల కాంతి చేత వెలుగుతాయి. <strong>ఉదాహరణకు:</strong> గ్రహాలు, ఉపగ్రహాలు, గ్రహశకలాలు, ఉల్కలు, తోకచుక్కలు.</p>
+
+    <h2>నక్షత్ర రాశులు మరియు ధ్రువ నక్షత్రం</h2>
+    <p>ఆకాశంలో వివిధ నక్షత్రాలు సమూహాలతో ఏర్పడిన నమూనాలను <strong>నక్షత్ర రాశులు</strong> అంటారు. వీటిని అవి కనిపించే ఆకారాన్ని బట్టి వివిధ వస్తువుల, జంతువుల, జీవుల పేర్లు పెట్టారు.</p>
+    <ul>
+        <li><strong>ఉర్సా మేజర్ లేదా బిగ్ బేర్:</strong> ఒక నక్షత్ర రాశి.</li>
+        <li><strong>సప్తర్షి మండలం:</strong> మనం చాలా తేలికగా గుర్తించదగిన నక్షత్ర రాశులలో ఒకటి (ఏడు నక్షత్రాల సమూహం).</li>
+    </ul>
+    <p>ప్రాచీన కాలంలో ప్రజలు రాత్రి సమయంలో నక్షత్రాల సహాయంతో దిక్కులను గుర్తించేవారు. ఉత్తరార్ధ గోళంలోని ప్రజలు ఉత్తర నక్షత్రం సహాయంతో ఉత్తర దిక్కును గుర్తించేవారు. ఈ ఉత్తర దిక్కున ఉండే నక్షత్రాన్ని <strong>ధ్రువ నక్షత్రం</strong> అంటారు. ఇది ఎల్లప్పుడూ ఆకాశంలో ఒకే స్థితిలో ఉంటుంది. సప్తర్షి నక్షత్ర రాశి సహాయంతో ఈ ధ్రువనక్షత్రాన్ని మనం గుర్తించవచ్చు.</p>
+
+    <div class="image-container">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800" alt="ధ్రువ నక్షత్రం">
+        <div class="image-caption">సప్తర్షి మండలం మరియు ధ్రువ నక్షత్రం గుర్తింపు</div>
+    </div>
+
+    <h2>సౌర కుటుంబం (Solar System)</h2>
+    <p>సూర్యుడు, సూర్యుడు చుట్టూ తిరిగే 8 గ్రహాలు, ఉపగ్రహాలు, గ్రహ శకలాలు, ఉల్కలు అని పిలవబడే కొన్ని ఖగోళ వస్తువులు సౌర వ్యవస్థను ఏర్పరుస్తాయి. సూర్యుడు యజమానిగా ఉన్న ఈ కుటుంబాన్ని <strong>సౌర కుటుంబం</strong> అంటారు.</p>
+    
+    <div class="highlight-box">
+        <p><strong>సూర్యుని ముఖ్యాంశాలు:</strong></p>
+        <ul>
+            <li>సూర్యుడు సౌర కుటుంబానికి మధ్యలో ఉన్నాడు.</li>
+            <li>సూర్యుడు ఉపరితలంపై దాదాపు <strong>6000 డిగ్రీల సెంటిగ్రేడ్‌</strong> ఉష్ణోగ్రత ఉంటుంది.</li>
+            <li>భూమి నుండి సూర్యుడికి మధ్య దూరం సుమారుగా <strong>15 కోట్ల కిలోమీటర్లు</strong>.</li>
+            <li>సూర్యునిలో మొత్తం <strong>13 లక్షల భూములు</strong> ఇమిడి పోగలవు.</li>
+            <li>సూర్యుని కాంతి భూమిని చేరుకోవడానికి పట్టే సమయం - <strong>8 నిమిషాలు</strong> (కాంతి వేగం గంటకు 3 లక్షల కిమీ).</li>
+        </ul>
+    </div>
+
+    <h2>గ్రహాల వరుసక్రమం (సూర్యుడి నుండి దూరం ప్రకారం)</h2>
+    <ol>
+        <li>బుధుడు</li>
+        <li>శుక్రుడు</li>
+        <li>భూమి</li>
+        <li>అంగారకుడు</li>
+        <li>బృహస్పతి</li>
+        <li>శని</li>
+        <li>ఇంద్రుడు (యురేనస్)</li>
+        <li>వరుణుడు (నెప్ట్యూన్)</li>
+    </ol>
+    
+    <div class="image-container">
+        <img src="https://i.ibb.co/qxJpJFB/1.jpg" alt="సౌర కుటుంబం కక్ష్యలు">
+        <div class="image-caption">సౌర కుటుంబంలోని ఎనిమిది గ్రహాల కక్ష్యలు</div>
+    </div>
+
+    <p>2006 సంవత్సరం వరకు 9 గ్రహాలు ఉండేవి. 2006లో <strong>ప్లూటో</strong> అనే గ్రహాన్ని గ్రహాల జాబితా నుండి తొలగించారు.</p>
+
+    <h2>అంతర గ్రహాలు మరియు బాహ్య గ్రహాలు</h2>
+    <table>
+        <tr>
+            <th>అంతర గ్రహాలు</th>
+            <th>బాహ్య గ్రహాలు</th>
+        </tr>
+        <tr>
+            <td>బుధుడు, శుక్రుడు, భూమి, అంగారకుడు</td>
+            <td>బృహస్పతి, శని, ఇంద్రుడు, వరుణుడు</td>
+        </tr>
+        <tr>
+            <td>చిన్నవిగా ఉండి రాళ్లతో కూడి ఉంటాయి</td>
+            <td>పెద్దవిగా ఉండి వాయువులు మరియు ద్రవాలతో కూడి ఉంటాయి</td>
+        </tr>
+    </table>
+
+    <h2>గ్రహాల విశేషాలు & కాల ప్రమాణాలు</h2>
+    <ul>
+        <li><strong>అతిపెద్ద గ్రహం:</strong> బృహస్పతి</li>
+        <li><strong>అతి చిన్న గ్రహం / సూర్యుడికి దగ్గరగా ఉన్నది:</strong> బుధుడు (పరిభ్రమణ కాలం: 88 రోజులు, భ్రమణ కాలం: 59 రోజులు)</li>
+        <li><strong>శుక్రుడు:</strong> భూమికి కవల గ్రహం / ఎర్త్ ట్విన్ (పరిభ్రమణ: 255 రోజులు, భ్రమణ: 243 రోజులు)</li>
+        <li><strong>భూమి:</strong> సూర్యుని నుండి 3వ గ్రహం, పరిమాణంలో 5వ పెద్ద గ్రహం (పరిభ్రమణ: 365 1/4 రోజులు, భ్రమణ: 24 గంటలు)</li>
+        <li><strong>అంగారకుడు:</strong> పరిభ్రమణ: 687 రోజులు, ఉపగ్రహాలు: 2</li>
+        <li><strong>బృహస్పతి:</strong> పరిభ్రమణ: 11 సం. 11 నెలలు, ఉపగ్రహాలు: 79</li>
+        <li><strong>శని:</strong> పరిభ్రమణ: 29 సంవత్సరాలు, ఉపగ్రహాలు: 82</li>
+        <li><strong>ఇంద్రుడు:</strong> పరిభ్రమణ: 84 సంవత్సరాలు, ఉపగ్రహాలు: 27</li>
+        <li><strong>వరుణుడు:</strong> పరిభ్రమణ: 164 సంవత్సరాలు, ఉపగ్రహాలు: 14</li>
+    </ul>
+
+    <h2>మన భూమి - నీలి గ్రహం</h2>
+    <p>భూమి ధ్రువాల వద్ద కొద్దిగా సమతలంగా ఉండి మధ్యలో ఉబ్బెత్తుగా ఉంటుంది. అందుకే దీనిని <strong>జియోయిడ్ (Geoid)</strong> అంటారు. జియోయిడ్ అనగా అర్థం భూమి లాంటి ఆకారం.</p>
+    <p>భూమి మీద మూడింట రెండు వంతుల ఉపరితలం నీటితో కప్పబడి ఉండటం వల్ల బాహ్య అంతరిక్షం నుండి నీలం రంగులో కనిపిస్తుంది. అందుకే భూమిని <strong>నీలి గ్రహం</strong> అంటారు.</p>
+    
+    <h3>భూమిపై ప్రధాన ఆవరణలు:</h3>
+    <ol>
+        <li><strong>శిలావరణం:</strong> రాళ్లు, నేలలతో కూడిన ఘన బాహ్య పొర.</li>
+        <li><strong>జలావరణం:</strong> మహాసముద్రాలు, నదులు, సరస్సులు, మంచు పొరలు మొదలైనవి.</li>
+        <li><strong>వాతావరణం:</strong> భూమి చుట్టూ విస్తరించి ఉన్న గాలి పొర (నత్రజని 78%, ఆక్సిజన్ 21% మొదలైన వాయువులు).</li>
+        <li><strong>జీవావరణం:</strong> మొదటి మూడు ఆవరణములతో పాటు తగిన వాతావరణం కలిసి జీవులు జీవించడాన్ని సాధ్యం చేసే ఆవరణ.</li>
+    </ol>
+
+    <h2>ఉపగ్రహాలు & అంతరిక్ష పరిశోధనలు</h2>
+    <p>బుధుడు, శుక్రుడు గ్రహాలకు ఉపగ్రహాలు లేవు. మిగిలిన వాటికి ఉన్నాయి. భూమి యొక్క ఏకైక సహజ ఉపగ్రహం <strong>చంద్రుడు</strong> (భూమికి దూరం: 3,84,000 కిమీ).</p>
+    
+    <div class="image-container">
+        <img src="https://images.unsplash.com/photo-1522030299830-16b8d3d049fe?w=800" alt="చంద్రుని ఉపరితలం">
+        <div class="image-caption">చంద్రుని ఉపరితలంపై నీల్ ఆర్మ్‌స్ట్రాంగ్ అడుగుపెట్టిన దృశ్యం</div>
+    </div>
+
+    <ul>
+        <li>చంద్రునిపై అడుగు పెట్టిన మొదటి వ్యక్తి: <strong>నీల్ ఆర్మ్‌స్ట్రాంగ్</strong> (అమెరికా, జూలై 21, 1969).</li>
+        <li>అంతరిక్షం పై వెళ్లిన మొదటి భారతీయ వ్యోమగామి: <strong>రాకేష్ శర్మ</strong> (ఏప్రిల్ 3, 1984).</li>
+        <li><strong>చంద్రయాన్-1:</strong> 2008 అక్టోబర్ 22న ప్రయోగించబడింది.</li>
+        <li><strong>చంద్రయాన్-2:</strong> 2019 జూలై 22న ప్రయోగించబడింది.</li>
+        <li><strong>మంగళయాన్ (MOM):</strong> 2014 సెప్టెంబర్ 24న అంగారక కక్ష్యకు చేరుకుంది.</li>
+    </ul>
+
+    <h3>మానవ నిర్మిత (కృత్రిమ) ఉపగ్రహాలు:</h3>
+    <p>భారతదేశం ప్రయోగించిన మొట్టమొదటి ఉపగ్రహం - <strong>ఆర్యభట్ట</strong> (1975). ఇతర ఉదాహరణలు: INSAT, IRS, ఎడ్యుశాట్.</p>
+    <p>భారత అంతరిక్ష పరిశోధన సంస్థ <strong>ఇస్రో (ISRO)</strong> 1969లో స్థాపించబడింది. దీని ప్రధాన కార్యాలయం బెంగళూరులో కలదు. శ్రీహరికోటలోని సతీష్ ధావన్ స్పేస్ సెంటర్ (SDSC-SHAR) నుండి ఉపగ్రహాలు ప్రయోగించబడతాయి.</p>
+
+    <h2>గ్రహశకలాలు, ఉల్కలు మరియు తోకచుక్కలు</h2>
+    <ul>
+        <li><strong>గ్రహ శకలాలు:</strong> అంగారక, బృహస్పతి గ్రహాల కక్ష్యల మధ్య తిరిగే చిన్న రాతి వస్తువులు.</li>
+        <li><strong>ఉల్కలు:</strong> సూర్యుడు చుట్టూ తిరిగే చిన్న చిన్న రాళ్లు. ఇవి భూవాతావరణంలోకి ప్రవేశించినప్పుడు ఘర్షణ కారణంగా కాలిపోతాయి.</li>
+        <li><strong>తోకచుక్క:</strong> తల (మంచు, ఘన కణాలు), తోక (వాయువులు) కలిగిన ఖగోళ వస్తువు. <strong>హేలీ తోకచుక్క</strong> ప్రతి 76 సంవత్సరాలకు ఒకసారి కనిపిస్తుంది (చివరిసారి 1986, మళ్లీ 2061లో కనిపిస్తుంది).</li>
+    </ul>
+
+    <h2>గెలాక్సీ మరియు విశ్వం</h2>
+    <p>నక్షత్రాలతో కూడిన పెద్ద సమూహాన్ని <strong>గెలాక్సీ</strong> అంటారు. మన సౌర కుటుంబం ఒక గెలాక్సీలో భాగం, దీనినే <strong>పాలపుంత (Milky Way)</strong> లేదా <strong>ఆకాశగంగ</strong> అంటారు. ఇలాంటి కొన్ని కోట్లాది గెలాక్సీల సమూహాన్ని <strong>విశ్వం</strong> అంటారు.</p>
+
+    <div class="image-container">
+        <img src="https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?w=800" alt="పాలపుంత గెలాక్సీ">
+        <div class="image-caption">పాలపుంత గెలాక్సీ (Milky Way Galaxy) దృశ్యం</div>
+    </div>
+
+</div>
+
+<script>
+    function toggleTheme() {
+        const html = document.documentElement;
+        const btn = document.getElementById('themeToggleBtn');
+        
+        if (html.getAttribute('data-theme') === 'dark') {
+            html.removeAttribute('data-theme');
+            btn.textContent = '☾';
+        } else {
+            html.setAttribute('data-theme', 'dark');
+            btn.textContent = '☼';
+        }
+    }
+</script>
+
+</body>
+</html>
